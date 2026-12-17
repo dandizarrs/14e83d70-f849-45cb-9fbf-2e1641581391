@@ -1,0 +1,12 @@
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/bof_time/zarr.json?versionId=2uef90oD351PH1.qJ0wmljmatOerPnBy
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Fbof_time%2Fzarr.json&download=true
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/eof_time/zarr.json?versionId=moHYlMV7NWQs45tKwT8KH1GBtzbdFFPJ
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Feof_time%2Fzarr.json&download=true
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/exposure_time/zarr.json?versionId=H6I1ZcYw_q9fM9qz8W.LS1vj_QiYDevT
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Fexposure_time%2Fzarr.json&download=true
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/frame_number/zarr.json?versionId=8eK4hOd.B.fxtYlFJ.8NPYWEA_0HoLX5
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Fframe_number%2Fzarr.json&download=true
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/readout_time/zarr.json?versionId=lRW6yQzCTwp_KMn0Zw9BSUgYl75CkeTH
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Freadout_time%2Fzarr.json&download=true
+1797502679s 1 https://dandiarchive.s3.amazonaws.com/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/prd/roi_count/zarr.json?versionId=BgBaoZrhhV7NQZa7UyJdmqIB4hoUx6aK
+1797502679s 1 https://api.dandiarchive.org/api/zarr/14e83d70-f849-45cb-9fbf-2e1641581391/files?prefix=prd%2Froi_count%2Fzarr.json&download=true
